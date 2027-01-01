@@ -1,0 +1,15 @@
+class Solution {
+public:
+    int majorityElement(vector<int>& nums) {
+       unordered_map <int,int> freq;
+       //freq map 
+        for(int x:nums){
+            freq[x]++;
+        }
+        for(auto it:freq){
+            if(2*it.second>nums.size()){
+            return it.first;
+        }}return 0;
+
+    }
+};
