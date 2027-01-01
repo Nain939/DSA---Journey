@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int maxSubArray(vector<int>& nums) {
+    //kadane algo allows to return the max subarray sum 
+//first we will create two sum 
+//one will store the current sum while other will store the maxsum value
+//if somehow the currsum becomes negative we will better choose 0 over negative current sum value
+      int currSum=0,maxSum=INT_MIN; 
+      for(int i=0;i<nums.size();i++){
+        currSum+=nums[i];
+        maxSum=max(maxSum,currSum);
+
+       if(currSum<0){
+        currSum=0;
+      }
+    }return maxSum;}
+};
