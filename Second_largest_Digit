@@ -22,7 +22,7 @@ int secondLargestDigit(int s){
 vector<int> ans;
 for(char ch:s){
 if(!isalpha(ch)){
-ans.push_back(ch);
+ans.push_back(ch-'0');
 }
 }if(ans.size()==0){return -1;
 }
